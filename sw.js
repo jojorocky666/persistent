@@ -1,5 +1,5 @@
 /* Persistent PWA service worker: caches only this app shell and icons, never personal records. */
-const CACHE_NAME = 'persistent-pwa-shell-v2';
+const CACHE_NAME = 'persistent-pwa-shell-v3';
 const APP_SHELL = [
   './',
   './index.html',
